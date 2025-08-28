@@ -1,0 +1,21 @@
+{
+  "name": "Kyros",
+  "short_name": "Kyros",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0b1220",
+  "theme_color": "#0ea5a4",
+  "description": "Kyros — tu asistente amigable con IA avanzada",
+  "icons": [
+    {
+      "src": "assets/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
